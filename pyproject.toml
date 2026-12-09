@@ -55,7 +55,7 @@ development = [
   "pytest-schema==0.1.2",
   "setuptools==84.2.1",
   "twine==7.0.0",
-  "virtualenv==21.15.8",
+  "virtualenv==21.15.9",
   "wheel==0.48.0",
 ]
 documentation = [
