@@ -16,7 +16,7 @@ dependencies = [
   "jupyterlab-code-formatter==3.1.0",
   "nbconvert==7.17.2",
   "notebook==7.6.6",
-  "protobuf==7.36.2",
+  "protobuf==7.37.0",
   "pyspark==4.2.1",
   "senzing-grpc==0.5.14",
 ]
